@@ -22,3 +22,9 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 -P -s main.py
 `MAKEFUN_OUTPUT_DIR` defaults to `/output` when unset. Runtime is about 13 seconds.
 
 Built by an AI agent for make.fun's "One Image: Grandpa Napping Through His Own Birthday Surprise" bounty.
+
+## Second glance
+
+- Party hat slipped over grandpa's forehead; snore mouth, Zzz trail.
+- Cake with four lit candles, shushing finger, hands over mouth, party horn about to blow.
+- The cat naps too, in its own party hat.

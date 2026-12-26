@@ -3,7 +3,8 @@
 
 Pure standard-library procedural illustration, 1024x1024 PNG.
 The joke in one glance: a calm sleeper in the middle, a celebration
-frozen mid-shout all around him. No text in the image.
+frozen mid-shout all around him. No text in the image:
+even the cat on the rug is asleep in its own party hat.
 Writes entry.png into $MAKEFUN_OUTPUT_DIR (default /output).
 """
 import math
